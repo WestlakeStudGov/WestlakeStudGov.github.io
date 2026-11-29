@@ -1,9 +1,9 @@
 {
  "source": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/28516/cms/events/generate_ical?filter_ids&section_ids",
- "updated": "2026-11-28T11:56:19Z",
+ "updated": "2026-11-29T11:56:34Z",
  "events": [
   {
-   "id": "whs-7024f333ecc34413899ab398",
+   "id": "whs-e2589e5ace5c40f88fcba87b",
    "title": "Boys Basketball vs Lehi/Girls vs Lone Peak",
    "start": "2026-12-01T15:00",
    "end": "2026-12-01T21:30",
@@ -13,7 +13,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-566301a10bcd40078bd34570",
+   "id": "whs-9da3a9d2c2ee4108becc34fc",
    "title": "Zero Fatalities",
    "start": "2026-12-01T18:00",
    "end": "2026-12-01T19:00",
@@ -23,7 +23,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-09d8290f4236447d99d85cd6",
+   "id": "whs-bde45b2e47744cfeb8b99c7b",
    "title": "Girls Wrestling vs Corner Canyon",
    "start": "2026-12-03T18:00",
    "end": "2026-12-03T21:00",
@@ -33,7 +33,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-c420c18486ce43b3addcce1f",
+   "id": "whs-6cfb4aa96e434648af4a352d",
    "title": "Ballroom Concert",
    "start": "2026-12-04T17:00",
    "end": "2026-12-04T18:30",
@@ -43,7 +43,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-20cd87fd9bb24e67b5ade140",
+   "id": "whs-47d1bc8abd594fd2918e6a5b",
    "title": "Orchestra Concert",
    "start": "2026-12-07T19:00",
    "end": "2026-12-07T21:00",
@@ -53,7 +53,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-6f17dc5e889b4d2db1ed27e4",
+   "id": "whs-d40765505b7b49ba8f7d9850",
    "title": "Band Concert",
    "start": "2026-12-08T19:00",
    "end": "2026-12-08T21:00",
@@ -63,7 +63,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-e291e29d5dcc488d9b8b4e59",
+   "id": "whs-9fe38532979e43ff8c5ffff7",
    "title": "Wrestling vs Mountain Ridge",
    "start": "2026-12-09T17:00",
    "end": "2026-12-09T20:45",
@@ -73,7 +73,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-d3166843b4e54efab2c9db20",
+   "id": "whs-8fe940d46514492996870207",
    "title": "Jazz Band Concert",
    "start": "2026-12-09T19:00",
    "end": "2026-12-09T21:00",
@@ -83,7 +83,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-66848c7afe544307b4750eb3",
+   "id": "whs-f2166073ff544d11887b4446",
    "title": "Choir Concert",
    "start": "2026-12-14T19:00",
    "end": "2026-12-14T21:00",
@@ -93,7 +93,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-2251b884fc8248118d50cc19",
+   "id": "whs-6f06dc1a074645b885872a21",
    "title": "Girls Wrestling vs Hillcrest",
    "start": "2026-12-15T18:00",
    "end": "2026-12-15T21:00",
@@ -103,7 +103,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-48543ad1d8e0411897bf9f68",
+   "id": "whs-44dbe8de793c4d108e9d0710",
    "title": "Dance Concerts",
    "start": "2026-12-16T17:00",
    "end": "2026-12-16T19:00",
@@ -113,7 +113,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-00e9521e7daf4eb4bfa7462f",
+   "id": "whs-6fbbec560fcf4efc9a5a5468",
    "title": "Wrestling vs Copper Hills",
    "start": "2026-12-16T17:00",
    "end": "2026-12-16T21:00",
@@ -123,7 +123,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-636215ab3a3e4e6e90502cca",
+   "id": "whs-ef7b8079723a433f890f85b3",
    "title": "Dance Concert",
    "start": "2026-12-16T19:00",
    "end": "2026-12-16T21:00",
@@ -133,7 +133,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-bd962960ba364a95a1bf3bbf",
+   "id": "whs-4b9acce3da694b39805e117f",
    "title": "Basketball vs Herriman",
    "start": "2027-01-05T15:00",
    "end": "2027-01-05T22:00",
@@ -143,7 +143,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-5822af06971e4b1699dd81df",
+   "id": "whs-5e522326e79b4deb87253a7a",
    "title": "Girls Wrestling vs Bingham",
    "start": "2027-01-13T18:00",
    "end": "2027-01-13T21:00",
@@ -153,7 +153,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-426521cccdd148a3a9667781",
+   "id": "whs-3e6ca6d8186d4def8d3abb89",
    "title": "Basketball vs Copper Hills",
    "start": "2027-01-15T15:00",
    "end": "2027-01-15T21:30",
@@ -163,7 +163,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-6b2611d2cfd54aed803ffcf8",
+   "id": "whs-bc6df284cb4c4d6b86359f6d",
    "title": "Boys Wrestling vs Cedar Valley",
    "start": "2027-01-20T17:00",
    "end": "2027-01-20T21:00",
@@ -173,7 +173,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-ed610820d47043df87d42b0e",
+   "id": "whs-2cee3c43c7174e3ba954caab",
    "title": "Boys Basketball vs Bingham",
    "start": "2027-01-22T15:30",
    "end": "2027-01-22T21:00",
@@ -183,7 +183,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-fa7af816ce104dc7804f6880",
+   "id": "whs-875c343e25524502b5039032",
    "title": "Orchestra Concert",
    "start": "2027-02-01T19:00",
    "end": "2027-02-01T21:00",
@@ -193,7 +193,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-f05a603970e749e1b59a2078",
+   "id": "whs-0ae6b4086f8143528b2eb302",
    "title": "Basketball vs Cedar Valley",
    "start": "2027-02-02T15:00",
    "end": "2027-02-02T21:45",
@@ -203,7 +203,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-8d3c69e4f8924cf4919d0851",
+   "id": "whs-fe1030d5c2864a0bbf98401e",
    "title": "Zero Fatalities",
    "start": "2027-02-02T18:00",
    "end": "2027-02-02T19:00",
@@ -213,7 +213,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-338b1098f91743e8a908a435",
+   "id": "whs-576119191d49448b9fe268be",
    "title": "Basketball vs Riverton",
    "start": "2027-02-12T15:00",
    "end": "2027-02-12T21:30",
@@ -223,7 +223,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-2917a86c11c44ad2bc45ad9d",
+   "id": "whs-1492a24cbe964ed8a0eb7e89",
    "title": "Girls Basketball vs Bingham",
    "start": "2027-02-16T15:30",
    "end": "2027-02-16T21:00",
@@ -233,7 +233,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0cd5eae6f5e04389955b30cd",
+   "id": "whs-9d654341aa084b52bafb75b1",
    "title": "Basketball vs Mountain Ridge",
    "start": "2027-02-19T15:00",
    "end": "2027-02-19T21:30",
@@ -243,7 +243,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0ee919ce439a40f4b46f3b09",
+   "id": "whs-dd90e2d161814f17ab7bf829",
    "title": "Jazz Concert",
    "start": "2027-02-25T19:00",
    "end": "2027-02-25T21:15",
@@ -253,7 +253,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-bc88966795b94ef198b29730",
+   "id": "whs-9cd377c397544dc59972a247",
    "title": "Orchestra Concert",
    "start": "2027-03-01T19:00",
    "end": "2027-03-01T20:30",
@@ -263,7 +263,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0369bd2ea9ff4cd0927ba6ff",
+   "id": "whs-5cff8aa808624a5893ee6560",
    "title": "Cluster Concert",
    "start": "2027-03-03T19:00",
    "end": "2027-03-03T21:30",
@@ -273,7 +273,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-4835e97a78754ddabe75b58a",
+   "id": "whs-99ef2ea86d3d404694545f4f",
    "title": "Band Concert",
    "start": "2027-03-04T19:00",
    "end": "2027-03-04T21:00",
@@ -283,7 +283,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-89fa471ddb8f405cba4cb6b4",
+   "id": "whs-cb8528526daa4445a7752ca0",
    "title": "Drama Region Showcase",
    "start": "2027-03-08T19:00",
    "end": "2027-03-08T20:30",
@@ -293,7 +293,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-46b97da5f80d4c169b306dba",
+   "id": "whs-2305d010af744df9aac426c3",
    "title": "Region Chamber Choir Festival",
    "start": "2027-03-23",
    "end": "",
@@ -303,7 +303,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-3d066a5589b14588a106da37",
+   "id": "whs-bd5fa2d05e1c4339bff1121f",
    "title": "Spring Musical",
    "start": "2027-03-25T19:00",
    "end": "2027-03-25T22:00",
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "id": "whs-9b3dfc14a6e54348994e4721",
+   "id": "whs-d447d31f17cc492687eb05db",
    "title": "Zero Fatalities",
    "start": "2027-04-22T18:00",
    "end": "2027-04-22T19:00",
@@ -339,7 +339,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-f7bba43261424a089c0ef270",
+   "id": "whs-2a6385d2d0cb4ee99e24458a",
    "title": "Percussion Concert",
    "start": "2027-04-27T19:00",
    "end": "2027-04-27T21:00",
