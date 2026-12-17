@@ -1,29 +1,9 @@
 {
  "source": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/28516/cms/events/generate_ical?filter_ids&section_ids",
- "updated": "2026-12-16T11:53:48Z",
+ "updated": "2026-12-17T11:47:57Z",
  "events": [
   {
-   "id": "whs-4024c8bf7bd04d74aca1b1f4",
-   "title": "Dance Concert",
-   "start": "2026-12-16T17:00",
-   "end": "2026-12-16T19:00",
-   "location": "",
-   "description": "Matt",
-   "category": "dance",
-   "moreDates": []
-  },
-  {
-   "id": "whs-7296adb16d6540d9a698dd2f",
-   "title": "Wrestling vs Copper Hills",
-   "start": "2026-12-16T17:00",
-   "end": "2026-12-16T21:00",
-   "location": "Main Gym",
-   "description": "5:00 JV \n6:00 Varsity Girls \n7:00 Varsity Boys",
-   "category": "wrestling",
-   "moreDates": []
-  },
-  {
-   "id": "whs-7d7752146a314dfe9077cee3",
+   "id": "whs-5eb1dde2913f4e3c954482c8",
    "title": "Basketball vs Herriman",
    "start": "2027-01-05T15:00",
    "end": "2027-01-05T22:00",
@@ -33,7 +13,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-934aecb0a99d4229866dd57d",
+   "id": "whs-c1cd3d3a835d457181248283",
    "title": "Girls Wrestling vs Bingham",
    "start": "2027-01-13T18:00",
    "end": "2027-01-13T21:00",
@@ -43,7 +23,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-c35d1410ddde46afb1aa3c55",
+   "id": "whs-93fb8cc5f6df4544a5f92ac7",
    "title": "Basketball vs Copper Hills",
    "start": "2027-01-15T15:00",
    "end": "2027-01-15T21:30",
@@ -53,7 +33,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-ff4fcf0d0079474cba3581c7",
+   "id": "whs-e50e8f3106594acfb3564b63",
    "title": "Boys Wrestling vs Cedar Valley",
    "start": "2027-01-20T17:00",
    "end": "2027-01-20T21:00",
@@ -63,7 +43,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-3ff4af3b7088404c80795477",
+   "id": "whs-900d7009e2b44124971d2905",
    "title": "Boys Basketball vs Bingham",
    "start": "2027-01-22T15:30",
    "end": "2027-01-22T21:00",
@@ -73,7 +53,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0abf9f5c182644eebb76e48d",
+   "id": "whs-0905b112ce2c4227b3493072",
    "title": "Orchestra Concert",
    "start": "2027-02-01T19:00",
    "end": "2027-02-01T21:00",
@@ -83,7 +63,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-8d9ddd1735764bdabc2f831c",
+   "id": "whs-e690bee725844cb0aad31f9d",
    "title": "Basketball vs Cedar Valley",
    "start": "2027-02-02T15:00",
    "end": "2027-02-02T21:45",
@@ -93,7 +73,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-f72d823377d44df59b50c700",
+   "id": "whs-57833371fff74a2791d15d9f",
    "title": "Zero Fatalities",
    "start": "2027-02-02T18:00",
    "end": "2027-02-02T19:00",
@@ -103,7 +83,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-ae07823c9a36438698d63e33",
+   "id": "whs-9e00e058c8ae401a8f6b09af",
    "title": "Basketball vs Riverton",
    "start": "2027-02-12T15:00",
    "end": "2027-02-12T21:30",
@@ -113,7 +93,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-8ceea540dd3e4e28ad48f386",
+   "id": "whs-346d33380abf451ab797d934",
    "title": "Girls Basketball vs Bingham",
    "start": "2027-02-16T15:30",
    "end": "2027-02-16T21:00",
@@ -123,7 +103,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0952303381504edbb3b7de50",
+   "id": "whs-a42fd2b38a844ad48565b5d7",
    "title": "Basketball vs Mountain Ridge",
    "start": "2027-02-19T15:00",
    "end": "2027-02-19T21:30",
@@ -133,7 +113,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-d93896f3d37943a88177b5a5",
+   "id": "whs-249e8b36fd99480fbaaf10c3",
    "title": "Jazz Concert",
    "start": "2027-02-25T19:00",
    "end": "2027-02-25T21:15",
@@ -143,7 +123,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-e93c65756ad346e0950dd4db",
+   "id": "whs-cc38bbf134e744dc934d1fa3",
    "title": "Orchestra Concert",
    "start": "2027-03-01T19:00",
    "end": "2027-03-01T20:30",
@@ -153,7 +133,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-b7f74a6354a743e1ac473b35",
+   "id": "whs-be242e80bcb64934922fb754",
    "title": "Cluster Concert",
    "start": "2027-03-03T19:00",
    "end": "2027-03-03T21:30",
@@ -163,7 +143,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-9890cce915b943d99e651c58",
+   "id": "whs-0eb16e719977426b89c0cc2b",
    "title": "Band Concert",
    "start": "2027-03-04T19:00",
    "end": "2027-03-04T21:00",
@@ -173,7 +153,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-059eaf3e2f304af59bffe6ed",
+   "id": "whs-4f00da881c3b46008c4fd0f6",
    "title": "Drama Region Showcase",
    "start": "2027-03-08T19:00",
    "end": "2027-03-08T20:30",
@@ -183,7 +163,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-3fcad32fd16b48478e54e70f",
+   "id": "whs-4d5c5142b4ce4ace87914830",
    "title": "Softball vs American Fork",
    "start": "2027-03-09T15:30",
    "end": "2027-03-09T19:30",
@@ -193,7 +173,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-ae903bfa8be0443a957fad92",
+   "id": "whs-9a2087fc2af84ea192323638",
    "title": "Boys Volleyball vs Bingham",
    "start": "2027-03-11T15:30",
    "end": "2027-03-11T21:00",
@@ -203,7 +183,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-06abbb16b3384474a14fb195",
+   "id": "whs-94650ff447c44e279dc681cc",
    "title": "Soph Boys Soccer vs AF",
    "start": "2027-03-11T17:00",
    "end": "2027-03-11T19:00",
@@ -213,7 +193,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-12c3a585106649818dee9a75",
+   "id": "whs-8ef9f7ecb25040f8950dbb03",
    "title": "Soph Boys Soccer vs West",
    "start": "2027-03-15T17:00",
    "end": "2027-03-15T19:00",
@@ -223,7 +203,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-be376a7960fa4116897ffaa1",
+   "id": "whs-437f34bce2e645de9f5b80c1",
    "title": "Track vs Mountain Ridge",
    "start": "2027-03-17T15:00",
    "end": "2027-03-17T18:00",
@@ -233,7 +213,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-014f7b497fd74180a645a578",
+   "id": "whs-913254e0305348b5a3e52b56",
    "title": "Softball vs Mountain Ridge",
    "start": "2027-03-18T15:30",
    "end": "2027-03-18T19:30",
@@ -243,7 +223,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-ba78236c45854f89aca77fc2",
+   "id": "whs-9f9027cfd00c46ca9b002afb",
    "title": "Softball vs Skyridge",
    "start": "2027-03-19T15:30",
    "end": "2027-03-19T19:30",
@@ -253,7 +233,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-bf9e346d4bd3485ea60a83bb",
+   "id": "whs-48c57d3675bb47aaadb6594c",
    "title": "Region Chamber Choir Festival",
    "start": "2027-03-23",
    "end": "",
@@ -263,7 +243,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-5a173ce9d33d4d1383af4994",
+   "id": "whs-04f3ce49e0474051908d308b",
    "title": "Softball vs Herriman",
    "start": "2027-03-25T15:30",
    "end": "2027-03-25T19:30",
@@ -273,7 +253,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-fd9bd0f4c80b4405a231dd9d",
+   "id": "whs-bb6e932198c645f99049d131",
    "title": "Soph Boys Soccer vs Lehi",
    "start": "2027-03-25T17:00",
    "end": "2027-03-25T19:00",
@@ -283,7 +263,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-9b7eb5aeb38e4f78a068b7e2",
+   "id": "whs-89ff90d8e7ed4393a7369721",
    "title": "Spring Musical",
    "start": "2027-03-25T19:00",
    "end": "2027-03-25T22:00",
@@ -309,7 +289,7 @@
    ]
   },
   {
-   "id": "whs-7030515ba6df4b23ad3d9f26",
+   "id": "whs-0f2af26ace594e22b3fb8aec",
    "title": "Frosh Softball vs Cedar Valley",
    "start": "2027-03-26T15:30",
    "end": "2027-03-26T19:30",
@@ -319,7 +299,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-09a44dfc992f40a9b01eef64",
+   "id": "whs-342b8f6934264374ac38645b",
    "title": "Soph Boys Soccer vs Lone Peak",
    "start": "2027-03-29T17:00",
    "end": "2027-03-29T19:00",
@@ -329,7 +309,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-6f796c70c29049f78e42b090",
+   "id": "whs-65b5487278534d8a831e6f43",
    "title": "Softball vs Cedar Valley",
    "start": "2027-03-30T15:30",
    "end": "2027-03-30T19:30",
@@ -339,7 +319,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-b94d9e6ec7354574b0a2085c",
+   "id": "whs-af82ef8f392e47fb9bdaf087",
    "title": "Boys Volleyball vs Riverton",
    "start": "2027-04-06T15:30",
    "end": "2027-04-06T20:30",
@@ -349,7 +329,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-5081d5f3e8bc405f849cd380",
+   "id": "whs-d81bdedb177147abb965a550",
    "title": "Frosh Softball vs Salem Hills",
    "start": "2027-04-14T15:30",
    "end": "2027-04-14T19:30",
@@ -359,7 +339,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-a6fbe007558d448f962c6630",
+   "id": "whs-ad32f7b547134a17829efbd1",
    "title": "Softball vs Bingham",
    "start": "2027-04-15T15:30",
    "end": "2027-04-15T19:30",
@@ -369,7 +349,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-f25a22351adb46fc99795d82",
+   "id": "whs-12967dec1f1b432b9c51fe69",
    "title": "Soph Boys Soccer vs Deer Creek",
    "start": "2027-04-19T17:00",
    "end": "2027-04-19T19:00",
@@ -379,7 +359,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-d599d8c05f964eff91d2b372",
+   "id": "whs-2c9607239f7e4c2cb6e83fb2",
    "title": "Boys Volleyball vs Copper Hills",
    "start": "2027-04-20T15:30",
    "end": "2027-04-20T20:30",
@@ -389,7 +369,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-c899bde4f7094bd2b68a5789",
+   "id": "whs-5123af81399c47d58b7e675d",
    "title": "Softball vs Copper Hills",
    "start": "2027-04-20T15:30",
    "end": "2027-04-20T19:30",
@@ -399,7 +379,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-0b737549151149aa8f4c8fb6",
+   "id": "whs-5e7af0e606ef4f2386d8928b",
    "title": "Softball vs Springville",
    "start": "2027-04-21T15:30",
    "end": "2027-04-21T19:30",
@@ -409,7 +389,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-1c174433f38246249b50baa5",
+   "id": "whs-41ad07122da245f0b9920c05",
    "title": "Boys Volleyball vs Herriman",
    "start": "2027-04-22T15:30",
    "end": "2027-04-22T20:30",
@@ -419,7 +399,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-950370409f3640749fd16109",
+   "id": "whs-2280e377fcbf4b7ebcaf4b33",
    "title": "Frosh Softball vs Payson",
    "start": "2027-04-22T15:30",
    "end": "2027-04-22T19:30",
@@ -429,7 +409,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-6f5db0cffac1463bb3734b01",
+   "id": "whs-b8d692b66d6342b58aa67654",
    "title": "Soph Boys Soccer vs Alta",
    "start": "2027-04-22T17:00",
    "end": "2027-04-22T19:00",
@@ -439,7 +419,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-26a599c3b5b246f690e5f897",
+   "id": "whs-e4dc95d8a2744171a7ff7604",
    "title": "Zero Fatalities",
    "start": "2027-04-22T18:00",
    "end": "2027-04-22T19:00",
@@ -449,7 +429,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-02e2a3abc6d94fdfad028d79",
+   "id": "whs-7623dac6da5746a59c2b80f7",
    "title": "Frosh Softball vs Lehi",
    "start": "2027-04-23T15:30",
    "end": "2027-04-23T19:30",
@@ -459,7 +439,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-8b6b396d713f452d80f1930f",
+   "id": "whs-1dcde34cf18c43a6b8d0bac9",
    "title": "Boys Volleyball vs Mountain Ridge",
    "start": "2027-04-27T15:30",
    "end": "2027-04-27T20:30",
@@ -469,7 +449,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-083f0387516c4944bef5fb2e",
+   "id": "whs-14599ff31fad432288194381",
    "title": "Softball vs Riverton",
    "start": "2027-04-27T15:30",
    "end": "2027-04-27T19:30",
@@ -479,7 +459,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-dad661c01821471b9e9d1678",
+   "id": "whs-eebb915bb221406eae707657",
    "title": "Percussion Concert",
    "start": "2027-04-27T19:00",
    "end": "2027-04-27T21:00",
@@ -489,7 +469,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-9ec252688c8544d59bd1ffec",
+   "id": "whs-95c961b758774ef598568be8",
    "title": "Softball vs Salem Hills",
    "start": "2027-04-30T15:30",
    "end": "2027-04-30T19:30",
@@ -499,7 +479,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-bf11772a134f4346bccac887",
+   "id": "whs-a9cb7cfce8254c39a0c6e620",
    "title": "Ballroom Concert",
    "start": "2027-04-30T17:00",
    "end": "2027-04-30T19:00",
@@ -509,7 +489,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-8ec7585f0cda44b6b4db7834",
+   "id": "whs-255bf6cffe7b42ffb78dad39",
    "title": "Ballroom Concerts",
    "start": "2027-04-30T19:00",
    "end": "2027-04-30T21:00",
@@ -519,7 +499,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-38b8b0b2b13e4cc3bfc8da14",
+   "id": "whs-0c88174a5ff64f57965c39d4",
    "title": "Musical Theatre Showcase",
    "start": "2027-05-03T19:00",
    "end": "2027-05-03T21:00",
@@ -529,7 +509,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-2cc4e7b8a8994a98b7e617f1",
+   "id": "whs-0707d8a998c240e2bc396569",
    "title": "Frosh Softball vs Grantsville",
    "start": "2027-05-04T15:30",
    "end": "2027-05-04T19:30",
@@ -539,7 +519,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-e8f6d51c768e4777a4651b71",
+   "id": "whs-35339c5142b64dd7b1c869b4",
    "title": "Jazz Concert",
    "start": "2027-05-04T19:00",
    "end": "2027-05-04T21:00",
@@ -549,7 +529,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-651d287d29ea4a1e87c99810",
+   "id": "whs-5693556649e3469487f06b76",
    "title": "Softball vs Lehi",
    "start": "2027-05-07T15:30",
    "end": "2027-05-07T19:30",
@@ -559,7 +539,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-aeb150acae2a49ee826fa26e",
+   "id": "whs-c9a8aa3c58be4fdca6057355",
    "title": "Choir",
    "start": "2027-05-10T19:00",
    "end": "2027-05-10T21:00",
@@ -569,7 +549,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-9e43ce8042394c838bd1d04d",
+   "id": "whs-b94329ff75874685bbdbbfe3",
    "title": "Band Concert",
    "start": "2027-05-11T19:00",
    "end": "2027-05-11T21:00",
@@ -579,7 +559,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-9d59bf48cb5e4ba89a2c4659",
+   "id": "whs-4a4b6edc56bc4168a49ade6c",
    "title": "Orchestra Concert",
    "start": "2027-05-12T19:00",
    "end": "2027-05-12T21:00",
@@ -589,7 +569,7 @@
    "moreDates": []
   },
   {
-   "id": "whs-bea0eeb8b60f430981754d18",
+   "id": "whs-66cedefb15444e66bf11526d",
    "title": "Dance Concert",
    "start": "2027-05-14T17:00",
    "end": "2027-05-14T19:00",
